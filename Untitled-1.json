@@ -1,0 +1,8 @@
+{
+  "homepage": "https://akshaykanchi03-afk.github.io/ak-fashion-store",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "deploy": "gh-pages -d dist"
+  }
+}
